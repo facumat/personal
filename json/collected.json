@@ -12,6 +12,13 @@
         "thoughts": null
     },
     {
+        "thing":"Common threads: stories from the quilt",
+        "from":"Robert Epstein",
+        "consumed":"2026-11-24",
+        "type":"movie",
+        "tags":["queerness", "quilt", "aids"]
+    },
+    {
         "thing": "Archivo Sociedades en Movimiento",
         "from": "UdelaR",
         "consumed": "2026-11-25",
@@ -19,7 +26,7 @@
         "type": "archive",
         "tags": [
             "queerness",
-            "taxonomy"
+            "keeping records"
         ],
         "thoughts": "Tremendo archivo de la historia de los movimientos LGBTIQ+ en Uruguay, y otros movimientos como los feminismos, movimientos afro y comunitarios."
     },
@@ -117,7 +124,7 @@
         "type": "resource",
         "consumed": "2026-9-19",
         "tags": [
-            "taxonomy",
+            "keeping records",
             "literature"
         ],
         "thoughts": "maybe can replace goodreads w this?"
@@ -220,7 +227,7 @@
         "url": "https://www.youtube.com/watch?v=IjiYIs0fk90&t=381s",
         "consumed": "2026-5-12",
         "tags": [
-            "taxonomy"
+            "keeping records"
         ],
         "thoughts": "Tiene unas ideas interesantes en cuánto al rol de la archivología, y de cómo tradicionalmente el archivo pretende freezar las cosas."
     },
@@ -814,18 +821,6 @@
         ]
     },
     {
-        "thing": "Sinners",
-        "from": "Ryan Coogler",
-        "year": "2026",
-        "consumed": "2026-2-8",
-        "type": "movie",
-        "genre": null,
-        "tags": [
-            "social justice"
-        ],
-        "thoughts": "Unexpectedly amazing. Not a terror movie fan, came into this movie with a friend who wanted to watch it and -even though my nerves were wrecked, a little- it was a tour de force of music, bonding, endurance, remembrance, suspense. It is quite frightening that we are at a time when this type of movies are necessary again, to remember this fight, to remember the enemy is still fresh and out there, to remember we need to come together over music and bonfires. Also THE scene where the past, present and future collide in that joyous explosion? One of those moments when the big screen sucks you in and everything from your life is left outside the cinema."
-    },
-    {
         "thing": "Sasha Stiles: A LIVING POEM",
         "from": "Terry Nguyen",
         "year": "2026",
@@ -980,7 +975,7 @@
         "type": "movie",
         "genre": null,
         "tags": [
-            "loneliness"
+            "mental health"
         ],
         "thoughts": "Al principio me preguntaba si estaba viendo un documental, una ficción, una cosa abstracta o qué. Hasta que entré en el lenguaje de la ficción contada por el contexto. Temáticamente, una película sobre la soledad y la desconexión en tiempos donde propiciar el sustento es difícil y las ciudades con puñados de millones de personas resultan asficciantes."
     },
@@ -1089,8 +1084,7 @@
         "type": "movie",
         "genre": null,
         "tags": [
-            "mental health",
-            "family"
+            "mental health"
         ],
         "thoughts": "Ya con el primer tramo narrando como Nora había escrito un cuento desde la perspectiva de su casa-objeto dije bueno, estoy sentadoseated."
     },
@@ -1202,7 +1196,7 @@
         "consumed": "2025-11-23",
         "type": "glossary",
         "tags": [
-            "taxonomy"
+            "keeping records"
         ],
         "thoughts": "Ana Julia, my boyfriend's friend/family, mentioned how Antonio Lussich would keep books classifying things like seeds, wood, plants, and much more. Instantly, it ringed a bell with my need and jhoy in collecting pieces of things that interest me."
     },
@@ -2562,8 +2556,7 @@
         "consumed": "2024-8-14",
         "type": "quote",
         "tags": [
-            "ai",
-            "virality"
+            "ai"
         ]
     },
     {
@@ -3439,17 +3432,7 @@
         "consumed": "2024-2-15",
         "type": "quote",
         "tags": [
-            "journaling"
-        ]
-    },
-    {
-        "thing": "La noche se le cuela en la razón",
-        "from": "Un transeúnte, Darnauchans",
-        "year": "1984",
-        "consumed": "2024-2-15",
-        "type": "quote",
-        "tags": [
-            "sadness is a blessing"
+            "keeping records"
         ]
     },
     {
