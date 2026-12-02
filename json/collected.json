@@ -12,6 +12,13 @@
         "thoughts": null
     },
     {
+        "thing":"Mundo Femenino",
+        "from":"Feliciano Centurión",
+        "consumed":"2026-12-1",
+        "type":"podcast",
+        "tags":["queerness", "art", "embroidery"]
+    },
+    {
         "thing":"Common threads: stories from the quilt",
         "from":"Robert Epstein",
         "consumed":"2026-11-24",
