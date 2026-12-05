@@ -12,6 +12,13 @@
         "thoughts": null
     },
     {
+        "thing":"La Palacios Libros",
+        "url":"https://librerialapalacio.vercel.app",
+        "consumed":"2026-12-5",
+        "type":"website",
+        "tags":["literature", "queerness"]
+    },
+    {
         "thing":"Mundo Femenino",
         "from":"Feliciano Centurión",
         "consumed":"2026-12-1",
