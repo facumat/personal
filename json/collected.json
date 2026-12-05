@@ -12,6 +12,20 @@
         "thoughts": null
     },
     {
+        "thing":"NYC Off Tech",
+        "url":"https://nycofftech.com",
+        "consumed":"2026-12-5",
+        "type":"publication",
+        "tags":["gathering", "the web"]
+    },
+    {
+        "thing":"The Luddites",
+        "consumed":"2026-12-5",
+        "type":"article",
+        "tags":["abajo el trabajo", "ai"],
+        "thoughts":"Textile workers in early 19th century England (1811 to 1816) who smashed the new mechanized looms and knitting frames that factory owners used to cut wages, replace skilled labor and lower quality. They weren't against technology itself, but against machines used to exploit workers. The movement was crushed by the state, with machine breaking made a capital crime. Today the name is used for people pushing back on tech that serves bosses over workers, like AI."
+    },
+    {
         "thing":"La Palacios Libros",
         "url":"https://librerialapalacio.vercel.app",
         "consumed":"2026-12-5",
