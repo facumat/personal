@@ -12,6 +12,13 @@
         "thoughts": null
     },
     {
+        "thing":"NYC Off Tech",
+        "url":"https://nycofftech.com",
+        "consumed":"2026-12-5",
+        "type":"publication",
+        "tags":["gathering", "the web"]
+    },
+    {
         "thing":"The Luddites",
         "consumed":"2026-12-5",
         "type":"article",
