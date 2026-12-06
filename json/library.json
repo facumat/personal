@@ -1,17 +1,1107 @@
 [
     {
-        "book": "null",
-        "from": "null",
-        "read": true
-    },
-    {
         "book": "Aún soltera",
         "from": "Dani Umpi",
         "read": true
     },
     {
-        "book": "Aún soltera",
+        "book": "Idea: Revista de la Biblioteca Nacional 9",
+        "from": "Biblioteca Nacional",
+        "read": false
+    },
+    {
+        "book": "Idea: la vida escrita",
+        "from": "Idea Vilariño",
+        "read": false
+    },
+    {
+        "book": "Teddy Sandoval and the Butch Gardens School of Art",
+        "from": "C. Ondine Chavoya, David Evans Frantz",
+        "read": false
+    },
+    {
+        "book": "Lo peor ya pasó",
+        "from": "Andrés Alberto",
+        "read": false
+    },
+    {
+        "book": "V for Vendetta",
+        "from": "Alan Moore, David Lloyd",
+        "read": false
+    },
+    {
+        "book": "Naked Body: An Anthology of Chinese Comics",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "Lúndrico",
+        "from": "Levedad",
+        "read": false
+    },
+    {
+        "book": "Cuerpos para odiar",
+        "from": "Claudia Rodríguez",
+        "read": false
+    },
+    {
+        "book": "Mi juventud unida",
+        "from": "Mariano Blatt",
+        "read": false
+    },
+    {
+        "book": "The Little Big Penis Book",
+        "from": "Dian Hanson",
+        "read": false
+    },
+    {
+        "book": "La Virgen Cabeza",
+        "from": "Gabriela Cabezón Cámara",
+        "read": false
+    },
+    {
+        "book": "Consejos de un sabelotodo",
+        "from": "John Waters",
+        "read": false
+    },
+    {
+        "book": "Cruising Diaries",
+        "from": "Franco Dupuy",
+        "read": false
+    },
+    {
+        "book": "Ciencia ficción capitalista",
+        "from": "Michel Nieva",
+        "read": false
+    },
+    {
+        "book": "El viaje inútil",
+        "from": "Camila Sosa Villada",
+        "read": false
+    },
+    {
+        "book": "Grindermanías",
+        "from": "Juan Pablo Sutherland",
+        "read": false
+    },
+    {
+        "book": "Canciones",
         "from": "Dani Umpi",
+        "read": false
+    },
+    {
+        "book": "Pasados queer en Latinoamérica",
+        "from": "Santiago Joaquín Insausti",
+        "read": false
+    },
+    {
+        "book": "No tengo amigos, tengo amores",
+        "from": "Pedro Lemebel",
+        "read": false
+    },
+    {
+        "book": "Why Are Faggots So Afraid of Faggots?",
+        "from": "Mattilda Bernstein Sycamore",
+        "read": false
+    },
+    {
+        "book": "Realidades: poesía reunida",
+        "from": "Susy Shock",
+        "read": false
+    },
+    {
+        "book": "Flores para Lola",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "Alguna vez pensé esto",
+        "from": "Mariano Blatt",
+        "read": false
+    },
+    {
+        "book": "Deseo de ser árbol",
+        "from": "Ángelo Néstore",
+        "read": false
+    },
+    {
+        "book": "Raving",
+        "from": "McKenzie Wark",
+        "read": false
+    },
+    {
+        "book": "Una buena salida",
+        "from": "Amalia di Leone",
+        "read": false
+    },
+    {
+        "book": "Against Equality",
+        "from": "Ryan Conrad (ed.)",
+        "read": false
+    },
+    {
+        "book": "Silencios",
+        "from": "Tillie Olsen",
+        "read": false
+    },
+    {
+        "book": "La mítika mákina de karaoke",
+        "from": "Juan Pablo Ramos",
+        "read": false
+    },
+    {
+        "book": "El fin del amor",
+        "from": "Tamara Tenenbaum",
+        "read": false
+    },
+    {
+        "book": "Devotas: antología de poesía lésbica",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "The Joy of Electronic Music",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Misterio en el Cabo Polonio",
+        "from": "Helen Velando",
+        "read": false
+    },
+    {
+        "book": "(h)amor7 roto",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "(h)amor2",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "(h)amor9 amigas",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "Popol Vuh",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Las aventuras de la China Iron",
+        "from": "Gabriela Cabezón Cámara",
+        "read": false
+    },
+    {
+        "book": "Todas las obras acabadas",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Acción Travesti Callejera Revolucionaria",
+        "from": "Sylvia Rivera, Marsha P. Johnson",
+        "read": false
+    },
+    {
+        "book": "Manifiesto contrasexual",
+        "from": "Paul B. Preciado",
+        "read": false
+    },
+    {
+        "book": "Pornotopía",
+        "from": "Paul B. Preciado",
+        "read": false
+    },
+    {
+        "book": "Yo soy el monstruo que os habla",
+        "from": "Paul B. Preciado",
+        "read": false
+    },
+    {
+        "book": "Tengo miedo torero",
+        "from": "Pedro Lemebel",
+        "read": false
+    },
+    {
+        "book": "Adiós mariquita linda",
+        "from": "Pedro Lemebel",
+        "read": false
+    },
+    {
+        "book": "Amelio, mi coronel",
+        "from": "Ignacio Casas",
+        "read": false
+    },
+    {
+        "book": "Los machos se duermen primero",
+        "from": "Rodolfo Omar Serio",
+        "read": false
+    },
+    {
+        "book": "El amante uruguayo",
+        "from": "Santiago Roncagliolo",
+        "read": false
+    },
+    {
+        "book": "Contrato familiar",
+        "from": "Virginia Anderson",
+        "read": false
+    },
+    {
+        "book": "Desplazamiento hacia el rojo",
+        "from": "Mariana Olivera Navilat",
+        "read": false
+    },
+    {
+        "book": "La enfermedad de las revistas",
+        "from": "Mariana Olivera Navilat",
+        "read": false
+    },
+    {
+        "book": "Vimos casas hundirse",
+        "from": "Yol Segura",
+        "read": false
+    },
+    {
+        "book": "Poeta griego arcaico",
+        "from": "Luis Felipe Fabre",
+        "read": false
+    },
+    {
+        "book": "Nadie duerma: otro libro de los besos",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Cuatro libros de poesía y un montón de ojos en la cabeza",
+        "from": "Pedro Dalton",
+        "read": false
+    },
+    {
+        "book": "Esta máquina roja",
+        "from": "Pablo Casacuberta",
+        "read": false
+    },
+    {
+        "book": "Poeta chileno",
+        "from": "Alejandro Zambra",
+        "read": false
+    },
+    {
+        "book": "Las malas",
+        "from": "Camila Sosa Villada",
+        "read": false
+    },
+    {
+        "book": "La traición de mi lengua",
+        "from": "Camila Sosa Villada",
+        "read": false
+    },
+    {
+        "book": "Soy una tonta por quererte",
+        "from": "Camila Sosa Villada",
+        "read": false
+    },
+    {
+        "book": "La novia de Sandro",
+        "from": "Camila Sosa Villada",
+        "read": false
+    },
+    {
+        "book": "Tesis sobre una domesticación",
+        "from": "Camila Sosa Villada",
+        "read": false
+    },
+    {
+        "book": "Por una pija que chupé chupapija me llamaron",
+        "from": "Juan Gallo, Mentah",
+        "read": false
+    },
+    {
+        "book": "Bad Gays: A Homosexual History",
+        "from": "Huw Lemmey, Ben Miller",
+        "read": false
+    },
+    {
+        "book": "Deseo de perro",
+        "from": "Sara Torres",
+        "read": false
+    },
+    {
+        "book": "Memoria",
+        "from": "Moria Casán",
+        "read": false
+    },
+    {
+        "book": "Brujería y contracultura gay",
+        "from": "Arthur Evans",
+        "read": false
+    },
+    {
+        "book": "El hermoso país donde los hombres desean a los hombres",
+        "from": "Biel Mesquida",
+        "read": false
+    },
+    {
+        "book": "The Garden Against Time",
+        "from": "Olivia Laing",
+        "read": false
+    },
+    {
+        "book": "The Velvet Rage",
+        "from": "Alan Downs",
+        "read": false
+    },
+    {
+        "book": "Un árbol se expande en el cielo",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "Seahorses: Trans, Nonbinary, and Gender-Expansive Pregnancy",
+        "from": "Simon Knaphus (ed.)",
+        "read": false
+    },
+    {
+        "book": "La máquina de pensar en Gladys",
+        "from": "Mario Levrero",
+        "read": false
+    },
+    {
+        "book": "Diario de un canalla / Burdeos, 1972",
+        "from": "Mario Levrero",
+        "read": false
+    },
+    {
+        "book": "El discurso vacío",
+        "from": "Mario Levrero",
+        "read": false
+    },
+    {
+        "book": "Irrupciones",
+        "from": "Mario Levrero",
+        "read": false
+    },
+    {
+        "book": "Cuadernos de ficción / Balnearios",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Prontos, listos, ya",
+        "from": "Inés Bortagaray",
+        "read": false
+    },
+    {
+        "book": "Ahora tendré que matarte",
+        "from": "Inés Bortagaray",
+        "read": false
+    },
+    {
+        "book": "Mestizorras",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Ramonera",
+        "from": "Elvis Guerra",
+        "read": false
+    },
+    {
+        "book": "Libro del desasosiego",
+        "from": "Fernando Pessoa",
+        "read": false
+    },
+    {
+        "book": "Un lugar seguro",
+        "from": "Olivia Teroba",
+        "read": false
+    },
+    {
+        "book": "¡Alemania, Alemania!",
+        "from": "Felipe Polleri",
+        "read": false
+    },
+    {
+        "book": "Las reuniones",
+        "from": "Rosario Bléfari",
+        "read": false
+    },
+    {
+        "book": "Diario del dinero",
+        "from": "Rosario Bléfari",
+        "read": false
+    },
+    {
+        "book": "Poemas en prosa",
+        "from": "Rosario Bléfari",
+        "read": false
+    },
+    {
+        "book": "Individuo armado",
+        "from": "Cristian Alcaraz",
+        "read": false
+    },
+    {
+        "book": "Antología personal",
+        "from": "Idea Vilariño",
+        "read": false
+    },
+    {
+        "book": "Poesía completa",
+        "from": "Idea Vilariño",
+        "read": false
+    },
+    {
+        "book": "Todo lo que no te pude decir",
+        "from": "Cristina Peri Rossi",
+        "read": false
+    },
+    {
+        "book": "Arqueología amorosa: antología poética",
+        "from": "Cristina Peri Rossi",
+        "read": false
+    },
+    {
+        "book": "El amor es una droga dura",
+        "from": "Cristina Peri Rossi",
+        "read": false
+    },
+    {
+        "book": "Poesía completa",
+        "from": "Cristina Peri Rossi",
+        "read": false
+    },
+    {
+        "book": "Coexistence",
+        "from": "Billy-Ray Belcourt",
+        "read": false
+    },
+    {
+        "book": "The Devil's Avenger",
+        "from": "B.H. Wolfe",
+        "read": false
+    },
+    {
+        "book": "El aliento del dragón",
+        "from": "Fernando González",
+        "read": false
+    },
+    {
+        "book": "El velero de cristal",
+        "from": "José Mauro de Vasconcelos",
+        "read": false
+    },
+    {
+        "book": "La cena",
+        "from": "José Mauro de Vasconcelos",
+        "read": false
+    },
+    {
+        "book": "El buen negro",
+        "from": "Adolfo Caminha",
+        "read": false
+    },
+    {
+        "book": "Pequeño recuento sobre mis faltas",
+        "from": "Cecilia Pavón",
+        "read": false
+    },
+    {
+        "book": "Libro de quejas",
+        "from": "Iti el hermoso",
+        "read": false
+    },
+    {
+        "book": "Slam FM",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "Papelucho gay en dictadura",
+        "from": "Juan Pablo Sutherland",
+        "read": false
+    },
+    {
+        "book": "(Im)paciente (In)esperado",
+        "from": "Bruno Eleonor",
+        "read": false
+    },
+    {
+        "book": "Guía de una marica enamorada",
+        "from": "Luca Andrea",
+        "read": false
+    },
+    {
+        "book": "Maricas muertas",
+        "from": "José Arenas",
+        "read": false
+    },
+    {
+        "book": "Soy lo prohibido",
+        "from": "José Arenas",
+        "read": false
+    },
+    {
+        "book": "Antología de poesía queer",
+        "from": "Ángelo Néstore (ed.)",
+        "read": false
+    },
+    {
+        "book": "Travesti / Una teoría lo suficientemente buena",
+        "from": "Marlene Wayar",
+        "read": false
+    },
+    {
+        "book": "La prostitución masculina",
+        "from": "Néstor Perlongher",
+        "read": false
+    },
+    {
+        "book": "Un lago que sube",
+        "from": "Mariano Blatt",
+        "read": false
+    },
+    {
+        "book": "Neutrin•s",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Andrógina",
+        "from": "Gemma Ríos",
+        "read": false
+    },
+    {
+        "book": "Cuatro legendarias en el Hotel Gondolín",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Antología de poesía trava/trans*/no binarie",
+        "from": "VV.AA.",
+        "read": false
+    },
+    {
+        "book": "Metafísica de la pereza",
+        "from": "Juan Evaristo Valls Boix",
+        "read": false
+    },
+    {
+        "book": "Cómo funciona la música",
+        "from": "David Byrne",
+        "read": false
+    },
+    {
+        "book": "De la estupidez a la locura",
+        "from": "Umberto Eco",
+        "read": false
+    },
+    {
+        "book": "Apocalípticos e integrados",
+        "from": "Umberto Eco",
+        "read": false
+    },
+    {
+        "book": "La inteligencia de las flores",
+        "from": "Maurice Maeterlinck",
+        "read": false
+    },
+    {
+        "book": "La cámara lúcida",
+        "from": "Roland Barthes",
+        "read": false
+    },
+    {
+        "book": "No logo",
+        "from": "Naomi Klein",
+        "read": false
+    },
+    {
+        "book": "Slouching Towards Bethlehem",
+        "from": "Joan Didion",
+        "read": false
+    },
+    {
+        "book": "Saber comer",
+        "from": "Miguel Kazarez, Nicolás Kronfeld",
+        "read": false
+    },
+    {
+        "book": "Bimbotiquín Vol. 1",
+        "from": "Señorita Bimbo",
+        "read": false
+    },
+    {
+        "book": "Microalmas",
+        "from": "Juan Solá",
+        "read": false
+    },
+    {
+        "book": "El elogio de la sombra",
+        "from": "Junichiro Tanizaki",
+        "read": false
+    },
+    {
+        "book": "Quiet",
+        "from": "Susan Cain",
+        "read": false
+    },
+    {
+        "book": "The Hobbit",
+        "from": "J.R.R. Tolkien",
+        "read": false
+    },
+    {
+        "book": "The Fellowship of the Ring",
+        "from": "J.R.R. Tolkien",
+        "read": false
+    },
+    {
+        "book": "The Two Towers",
+        "from": "J.R.R. Tolkien",
+        "read": false
+    },
+    {
+        "book": "The Return of the King",
+        "from": "J.R.R. Tolkien",
+        "read": false
+    },
+    {
+        "book": "El Silmarillion",
+        "from": "J.R.R. Tolkien",
+        "read": false
+    },
+    {
+        "book": "Un año sin amor",
+        "from": "Pablo Pérez",
+        "read": false
+    },
+    {
+        "book": "Mis padres",
+        "from": "Hervé Guibert",
+        "read": false
+    },
+    {
+        "book": "This Winter",
+        "from": "Alice Oseman",
+        "read": false
+    },
+    {
+        "book": "Nick and Charlie",
+        "from": "Alice Oseman",
+        "read": false
+    },
+    {
+        "book": "Heartstopper Volume 1",
+        "from": "Alice Oseman",
+        "read": false
+    },
+    {
+        "book": "Heartstopper Volume 2",
+        "from": "Alice Oseman",
+        "read": false
+    },
+    {
+        "book": "Heartstopper Volume 3",
+        "from": "Alice Oseman",
+        "read": false
+    },
+    {
+        "book": "Heartstopper Volume 4",
+        "from": "Alice Oseman",
+        "read": false
+    },
+    {
+        "book": "Fragmentado: crónica de un trava anunciado",
+        "from": "Ciro Benjamín",
+        "read": false
+    },
+    {
+        "book": "Trayectorias trans",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "No develarás el misterio",
+        "from": "Marosa di Giorgio",
+        "read": false
+    },
+    {
+        "book": "Poesía reunida",
+        "from": "Teresa Wilms Montt",
+        "read": false
+    },
+    {
+        "book": "Vaquera invertida",
+        "from": "McKenzie Wark",
+        "read": false
+    },
+    {
+        "book": "Las flores del mal. El spleen de París. Los paraísos artificiales",
+        "from": "Charles Baudelaire",
+        "read": false
+    },
+    {
+        "book": "La vergüenza",
+        "from": "Annie Ernaux",
+        "read": false
+    },
+    {
+        "book": "La casa encantada y otros cuentos",
+        "from": "Virginia Woolf",
+        "read": false
+    },
+    {
+        "book": "Las olas",
+        "from": "Virginia Woolf",
+        "read": false
+    },
+    {
+        "book": "Un cuarto propio",
+        "from": "Virginia Woolf",
+        "read": false
+    },
+    {
+        "book": "Orlando",
+        "from": "Virginia Woolf",
+        "read": false
+    },
+    {
+        "book": "Demian",
+        "from": "Hermann Hesse",
+        "read": false
+    },
+    {
+        "book": "Rosshalde",
+        "from": "Hermann Hesse",
+        "read": false
+    },
+    {
+        "book": "El lobo estepario",
+        "from": "Hermann Hesse",
+        "read": false
+    },
+    {
+        "book": "Bajo las ruedas",
+        "from": "Hermann Hesse",
+        "read": false
+    },
+    {
+        "book": "Delusion in Death",
+        "from": "J.D. Robb",
+        "read": false
+    },
+    {
+        "book": "The Informers",
+        "from": "Bret Easton Ellis",
+        "read": false
+    },
+    {
+        "book": "Menos que cero",
+        "from": "Bret Easton Ellis",
+        "read": false
+    },
+    {
+        "book": "American Psycho",
+        "from": "Bret Easton Ellis",
+        "read": false
+    },
+    {
+        "book": "Suites imperiales",
+        "from": "Bret Easton Ellis",
+        "read": false
+    },
+    {
+        "book": "Estrechamente vigilados por la locura",
+        "from": "Héctor Anabitarte",
+        "read": false
+    },
+    {
+        "book": "Giovanni's Room",
+        "from": "James Baldwin",
+        "read": false
+    },
+    {
+        "book": "Bonita Luxemburgo",
+        "from": "Sebastián Suñé",
+        "read": false
+    },
+    {
+        "book": "About a Boy",
+        "from": "Nick Hornby",
+        "read": false
+    },
+    {
+        "book": "Fahrenheit 451",
+        "from": "Ray Bradbury",
+        "read": false
+    },
+    {
+        "book": "Un mundo feliz",
+        "from": "Aldous Huxley",
+        "read": false
+    },
+    {
+        "book": "84, Charing Cross Road",
+        "from": "Helene Hanff",
+        "read": false
+    },
+    {
+        "book": "La ridícula idea de no volver a verte",
+        "from": "Rosa Montero",
+        "read": false
+    },
+    {
+        "book": "La fugitiva",
+        "from": "Marcel Proust",
+        "read": false
+    },
+    {
+        "book": "La vida instrucciones de uso",
+        "from": "Georges Perec",
+        "read": false
+    },
+    {
+        "book": "Mi año de descanso y relajación",
+        "from": "Ottessa Moshfegh",
+        "read": false
+    },
+    {
+        "book": "Poemas de la oficina / Poemas del hoyporhoy",
+        "from": "Mario Benedetti",
+        "read": false
+    },
+    {
+        "book": "I Felt a Funeral, in My Brain",
+        "from": "Will Walton",
+        "read": false
+    },
+    {
+        "book": "El signo trágico",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Gualicho",
+        "from": "Gael Policano Rossi",
+        "read": false
+    },
+    {
+        "book": "Machito",
+        "from": "Gael Policano Rossi",
+        "read": false
+    },
+    {
+        "book": "Patty Diphusa",
+        "from": "Pedro Almodóvar",
+        "read": false
+    },
+    {
+        "book": "Un beso de Dick",
+        "from": "Fernando Molano Vargas",
+        "read": false
+    },
+    {
+        "book": "Un destino común",
+        "from": "Lucrecia Martel",
+        "read": false
+    },
+    {
+        "book": "Once",
+        "from": "Patricia Highsmith",
+        "read": false
+    },
+    {
+        "book": "Lecturas cruzadas",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Costuras",
+        "from": "María Belén Sánchez",
+        "read": false
+    },
+    {
+        "book": "Plaza de los lirios",
+        "from": "José María Borghello",
+        "read": false
+    },
+    {
+        "book": "El gran espejo del amor entre hombres",
+        "from": "Ihara Saikaku",
+        "read": false
+    },
+    {
+        "book": "Palestina en pedazos",
+        "from": "Lina Meruane",
+        "read": false
+    },
+    {
+        "book": "Oreja madre",
+        "from": "Dani Zelko",
+        "read": false
+    },
+    {
+        "book": "La furia de las imágenes",
+        "from": "Joan Fontcuberta",
+        "read": false
+    },
+    {
+        "book": "Sobre la fotografía",
+        "from": "Susan Sontag",
+        "read": false
+    },
+    {
+        "book": "El Principito",
+        "from": "Antoine de Saint-Exupéry",
+        "read": false
+    },
+    {
+        "book": "El Satiricón",
+        "from": "Petronio",
+        "read": false
+    },
+    {
+        "book": "The Trial",
+        "from": "Franz Kafka",
+        "read": false
+    },
+    {
+        "book": "Pescar por fin tu corazón inquieto / Poesías completas",
+        "from": "Emma Barrandéguy",
+        "read": false
+    },
+    {
+        "book": "Obra poética",
+        "from": "Circe Maia",
+        "read": false
+    },
+    {
+        "book": "Mugre rosa",
+        "from": "Fernanda Trías",
+        "read": false
+    },
+    {
+        "book": "La pasión según G.H.",
+        "from": "Clarice Lispector",
+        "read": false
+    },
+    {
+        "book": "Algunas familias normales",
+        "from": "Mariana Sández",
+        "read": false
+    },
+    {
+        "book": "Herodes",
+        "from": "Damián González Bertolino",
+        "read": false
+    },
+    {
+        "book": "La mujer desnuda",
+        "from": "Armonía Somers",
+        "read": false
+    },
+    {
+        "book": "Desastres naturales",
+        "from": "Tamara Silva Bernaschina",
+        "read": false
+    },
+    {
+        "book": "La mala hora",
+        "from": "Gabriel García Márquez",
+        "read": false
+    },
+    {
+        "book": "Una curiosidad nueva",
+        "from": "Santiago Nader",
+        "read": false
+    },
+    {
+        "book": "Cómo me hice viernes",
+        "from": "Juan Forn",
+        "read": false
+    },
+    {
+        "book": "Nadar en la oscuridad",
+        "from": "Tomasz Jedrowski",
+        "read": false
+    },
+    {
+        "book": "La insoportable levedad del ser",
+        "from": "Milan Kundera",
+        "read": false
+    },
+    {
+        "book": "1984",
+        "from": "George Orwell",
+        "read": false
+    },
+    {
+        "book": "Hispania Help",
+        "from": "Mercedes Estramil",
+        "read": false
+    },
+    {
+        "book": "El vampiro de la colonia Roma",
+        "from": "Luis Zapata",
+        "read": false
+    },
+    {
+        "book": "Tarot vaquero",
+        "from": "Bernardo Carbó",
+        "read": false
+    },
+    {
+        "book": "Terrorismo emocional",
+        "from": "Josefina Trías",
+        "read": false
+    },
+    {
+        "book": "Platero y yo",
+        "from": "Juan Ramón Jiménez",
+        "read": false
+    },
+    {
+        "book": "Los restos del naufragio",
+        "from": "Francisco Álvez Francese, Gastón Haro",
+        "read": false
+    },
+    {
+        "book": "Lo que pasa es que te quiero",
+        "from": "Gloria Fuertes",
+        "read": false
+    },
+    {
+        "book": "Poesía completa",
+        "from": "Alejandra Pizarnik",
+        "read": false
+    },
+    {
+        "book": "Diarios",
+        "from": "Alejandra Pizarnik",
+        "read": false
+    },
+    {
+        "book": "Tan poca vida",
+        "from": "Hanya Yanagihara",
+        "read": false
+    },
+    {
+        "book": "The Handmaid's Tale",
+        "from": "Margaret Atwood",
+        "read": false
+    },
+    {
+        "book": "The Testaments",
+        "from": "Margaret Atwood",
+        "read": false
+    },
+    {
+        "book": "Poesía completa",
+        "from": "Anne Sexton",
         "read": false
     }
 ]
