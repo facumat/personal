@@ -1,5 +1,65 @@
 [
     {
+        "book": "The Joy of Electronic Music",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Popol Vuh",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Todas las obras acabadas",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Nadie duerma: otro libro de los besos",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Cuadernos de ficción / Balnearios",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Mestizorras",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "La cena",
+        "from": "José Mauro de Vasconcelos",
+        "read": false
+    },
+    {
+        "book": "Neutrin•s",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Cuatro legendarias en el Hotel Gondolín",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Trayectorias trans",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "El signo trágico",
+        "from": "",
+        "read": false
+    },
+    {
+        "book": "Lecturas cruzadas",
+        "from": "",
+        "read": false
+    },
+    {
         "book": "Aún soltera",
         "from": "Dani Umpi",
         "read": true
@@ -160,11 +220,6 @@
         "read": false
     },
     {
-        "book": "The Joy of Electronic Music",
-        "from": "",
-        "read": false
-    },
-    {
         "book": "Misterio en el Cabo Polonio",
         "from": "Helen Velando",
         "read": false
@@ -185,18 +240,8 @@
         "read": false
     },
     {
-        "book": "Popol Vuh",
-        "from": "",
-        "read": false
-    },
-    {
         "book": "Las aventuras de la China Iron",
         "from": "Gabriela Cabezón Cámara",
-        "read": false
-    },
-    {
-        "book": "Todas las obras acabadas",
-        "from": "",
         "read": false
     },
     {
@@ -267,11 +312,6 @@
     {
         "book": "Poeta griego arcaico",
         "from": "Luis Felipe Fabre",
-        "read": false
-    },
-    {
-        "book": "Nadie duerma: otro libro de los besos",
-        "from": "",
         "read": false
     },
     {
@@ -385,11 +425,6 @@
         "read": false
     },
     {
-        "book": "Cuadernos de ficción / Balnearios",
-        "from": "",
-        "read": false
-    },
-    {
         "book": "Prontos, listos, ya",
         "from": "Inés Bortagaray",
         "read": false
@@ -397,11 +432,6 @@
     {
         "book": "Ahora tendré que matarte",
         "from": "Inés Bortagaray",
-        "read": false
-    },
-    {
-        "book": "Mestizorras",
-        "from": "",
         "read": false
     },
     {
@@ -495,11 +525,6 @@
         "read": false
     },
     {
-        "book": "La cena",
-        "from": "José Mauro de Vasconcelos",
-        "read": false
-    },
-    {
         "book": "El buen negro",
         "from": "Adolfo Caminha",
         "read": false
@@ -565,18 +590,8 @@
         "read": false
     },
     {
-        "book": "Neutrin•s",
-        "from": "",
-        "read": false
-    },
-    {
         "book": "Andrógina",
         "from": "Gemma Ríos",
-        "read": false
-    },
-    {
-        "book": "Cuatro legendarias en el Hotel Gondolín",
-        "from": "",
         "read": false
     },
     {
@@ -717,11 +732,6 @@
     {
         "book": "Fragmentado: crónica de un trava anunciado",
         "from": "Ciro Benjamín",
-        "read": false
-    },
-    {
-        "book": "Trayectorias trans",
-        "from": "",
         "read": false
     },
     {
@@ -880,11 +890,6 @@
         "read": false
     },
     {
-        "book": "El signo trágico",
-        "from": "",
-        "read": false
-    },
-    {
         "book": "Gualicho",
         "from": "Gael Policano Rossi",
         "read": false
@@ -912,11 +917,6 @@
     {
         "book": "Once",
         "from": "Patricia Highsmith",
-        "read": false
-    },
-    {
-        "book": "Lecturas cruzadas",
-        "from": "",
         "read": false
     },
     {
