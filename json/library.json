@@ -1,32 +1,32 @@
 [
     {
         "book": "The Joy of Electronic Music",
-        "from": "",
+        "from": "Matas Petrikas",
         "read": false
     },
     {
         "book": "Popol Vuh",
-        "from": "",
+        "from": "Kʼicheʼ Mayas",
         "read": false
     },
     {
         "book": "Todas las obras acabadas",
-        "from": "",
+        "from": "Ioshua",
         "read": false
     },
     {
         "book": "Nadie duerma: otro libro de los besos",
-        "from": "",
-        "read": false
+        "from": "Los Besos, Paula Trama",
+        "read": true
     },
     {
         "book": "Cuadernos de ficción / Balnearios",
-        "from": "",
-        "read": false
+        "from": "Antolog[ia uruguaya",
+        "read": true
     },
     {
-        "book": "Mestizorras",
-        "from": "",
+        "book": "Taller de chapa y pintura",
+        "from": "Mestizorras",
         "read": false
     },
     {
@@ -41,22 +41,22 @@
     },
     {
         "book": "Cuatro legendarias en el Hotel Gondolín",
-        "from": "",
+        "from": "Marlene Wayar, Marisa Acevedo, Zoe López y Viviana Borges",
         "read": false
     },
     {
         "book": "Trayectorias trans",
-        "from": "",
+        "from": "Susana Rostagnol y Laura Recalde",
         "read": false
     },
     {
         "book": "El signo trágico",
-        "from": "",
+        "from": "Genaro Longo",
         "read": false
     },
     {
-        "book": "Lecturas cruzadas",
-        "from": "",
+        "book": "Zona degenerada - Lecturas cruzadas",
+        "from": "Fernando Barrios",
         "read": false
     },
     {
@@ -82,12 +82,12 @@
     {
         "book": "Lo peor ya pasó",
         "from": "Andrés Alberto",
-        "read": false
+        "read": true
     },
     {
         "book": "V for Vendetta",
         "from": "Alan Moore, David Lloyd",
-        "read": false
+        "read": true
     },
     {
         "book": "Naked Body: An Anthology of Chinese Comics",
@@ -97,27 +97,22 @@
     {
         "book": "Lúndrico",
         "from": "Levedad",
-        "read": false
+        "read": true
     },
     {
         "book": "Cuerpos para odiar",
         "from": "Claudia Rodríguez",
-        "read": false
+        "read": true
     },
     {
         "book": "Mi juventud unida",
         "from": "Mariano Blatt",
-        "read": false
-    },
-    {
-        "book": "The Little Big Penis Book",
-        "from": "Dian Hanson",
-        "read": false
+        "read": true
     },
     {
         "book": "La Virgen Cabeza",
         "from": "Gabriela Cabezón Cámara",
-        "read": false
+        "read": true
     },
     {
         "book": "Consejos de un sabelotodo",
@@ -137,17 +132,17 @@
     {
         "book": "El viaje inútil",
         "from": "Camila Sosa Villada",
-        "read": false
+        "read": true
     },
     {
         "book": "Grindermanías",
         "from": "Juan Pablo Sutherland",
-        "read": false
+        "read": true
     },
     {
         "book": "Canciones",
         "from": "Dani Umpi",
-        "read": false
+        "read": true
     },
     {
         "book": "Pasados queer en Latinoamérica",
@@ -167,7 +162,7 @@
     {
         "book": "Realidades: poesía reunida",
         "from": "Susy Shock",
-        "read": false
+        "read": true
     },
     {
         "book": "Flores para Lola",
@@ -182,7 +177,7 @@
     {
         "book": "Deseo de ser árbol",
         "from": "Ángelo Néstore",
-        "read": false
+        "read": true
     },
     {
         "book": "Raving",
@@ -217,17 +212,17 @@
     {
         "book": "Devotas: antología de poesía lésbica",
         "from": "VV.AA.",
-        "read": false
+        "read": true
     },
     {
         "book": "Misterio en el Cabo Polonio",
         "from": "Helen Velando",
-        "read": false
+        "read": true
     },
     {
         "book": "(h)amor7 roto",
         "from": "VV.AA.",
-        "read": false
+        "read": true
     },
     {
         "book": "(h)amor2",
@@ -242,7 +237,7 @@
     {
         "book": "Las aventuras de la China Iron",
         "from": "Gabriela Cabezón Cámara",
-        "read": false
+        "read": true
     },
     {
         "book": "Acción Travesti Callejera Revolucionaria",
@@ -262,12 +257,12 @@
     {
         "book": "Yo soy el monstruo que os habla",
         "from": "Paul B. Preciado",
-        "read": false
+        "read": true
     },
     {
         "book": "Tengo miedo torero",
         "from": "Pedro Lemebel",
-        "read": false
+        "read": true
     },
     {
         "book": "Adiós mariquita linda",
@@ -282,7 +277,7 @@
     {
         "book": "Los machos se duermen primero",
         "from": "Rodolfo Omar Serio",
-        "read": false
+        "read": true
     },
     {
         "book": "El amante uruguayo",
@@ -292,7 +287,7 @@
     {
         "book": "Contrato familiar",
         "from": "Virginia Anderson",
-        "read": false
+        "read": true
     },
     {
         "book": "Desplazamiento hacia el rojo",

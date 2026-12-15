@@ -12,6 +12,48 @@
         "thoughts": null
     },
     {
+        "thing":"The bath, 1951",
+        "from":"Paul Cadmus",
+        "image":"images/collected/cadmusbath1950.jpg",
+        "consumed":"2026-12-14",
+        "type":"art",
+        "tags":["homoerotic art"]
+    },
+    {
+        "thing":"El bosque sagrado",
+        "from":"Manuel Garrido Palacios",
+        "url":"https://www.rtve.es/play/videos/el-bosque-sagrado/",
+        "consumed":"2026-12-11",
+        "type":"series",
+        "tags":["spain"],
+        "thoughts":"Serie sobre la vida en el campo en España en los 80."
+    },
+    {
+        "thing":"This is our world now... the world of the electron and the switch, the beauty of the baud.  We make use of a service already existing without paying for what could be dirt-cheap if it wasn't run by profiteering gluttons, and you call us criminals.  We explore... and you call us criminals.  We seek after knowledge... and you call us criminals.  We exist without skin color, without nationality, without religious bias... and you call us criminals. You build atomic bombs, you wage wars, you murder, cheat, and lie to us and try to make us believe it's for our own good, yet we're the criminals.",
+        "from":"Hackers Manifesto",
+        "url":"https://phrack.org/issues/7/hackers-manifesto",
+        "consumed":"2026-12-09",
+        "type":"quote",
+        "tags":["the web"]
+    },
+    {
+        "thing":"Sophie Nadel",
+        "url":"https://sophienadel.com/",
+        "type":"website",
+        "consumed":"2026-12-09",
+        "tags":["embroidery"],
+        "thoughts":"es bárbara ella y su trabajo en la intersección entre bordado y tecnología-data-web es espectacular"
+    },
+    {
+        "thing":"Naive Weekly",
+        "from":"Buggery, crime of",
+        "url":"https://naiveweekly.com/",
+        "consumed":"2026-12-07",
+        "tags":["the web"],
+        "type":"archive",
+        "thoughts":"Amazing curated list of resources, sites, places documenting the slow poetic web."
+    },
+    {
         "thing":"NYC Off Tech",
         "url":"https://nycofftech.com",
         "consumed":"2026-12-5",

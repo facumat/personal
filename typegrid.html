@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Type Grid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f4f1ea;
+    --ink: #141414;
+    --muted: #6f6a60;
+    --line: #14141433;
+    --accent: #2b5cff;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .wrap {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    min-height: 100vh;
+  }
+  .panel {
+    padding: 24px;
+    border-right: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+  .head a { color: var(--muted); text-decoration: none; }
+  .head a:hover { color: var(--ink); }
+  h1 {
+    font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 800;
+    font-size: 34px;
+    line-height: 0.9;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  button, .filebtn {
+    font: inherit;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--ink);
+    padding: 9px 12px;
+    cursor: pointer;
+    flex: 1 1 auto;
+    text-align: center;
+    white-space: nowrap;
+  }
+  button:hover, .filebtn:hover { background: var(--ink); color: var(--paper); }
+  button.primary { background: var(--ink); color: var(--paper); }
+  button.primary:hover { background: var(--accent); border-color: var(--accent); }
+  button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .group { display: flex; flex-direction: column; gap: 10px; }
+  .label { color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; font-size: 10px; }
+  .slider { display: grid; grid-template-columns: 72px 1fr 38px; white-space: nowrap; align-items: center; gap: 10px; }
+  .slider output { text-align: right; font-variant-numeric: tabular-nums; }
+  input[type=range] { width: 100%; accent-color: var(--ink); }
+  select {
+    font: inherit; color: var(--ink); background: transparent;
+    border: 1px solid var(--ink); border-radius: 0; padding: 8px; width: 100%;
+  }
+  input[type=text] {
+    font: inherit; color: var(--ink); background: transparent;
+    border: 0; border-bottom: 1px solid var(--ink); padding: 6px 0; width: 100%;
+  }
+  ul.help { list-style: none; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+  ul.help b { color: var(--ink); font-weight: 600; }
+  .status { min-height: 18px; color: var(--accent); }
+  .stage {
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px; min-width: 0;
+  }
+  .poster {
+    width: min(100%, calc((100vh - 48px) * 1000 / 1469));
+    aspect-ratio: 1000 / 1469;
+    position: relative;
+    box-shadow: 0 1px 0 #0001, 0 12px 40px #0002;
+  }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #kb { position: fixed; left: -100px; top: 0; width: 10px; height: 10px; opacity: 0; font-size: 16px; }
+  @media (max-width: 820px) {
+    .wrap { grid-template-columns: 1fr; }
+    .stage { order: -1; padding: 16px; }
+    .poster { width: 100%; }
+    .panel { border-right: 0; border-top: 1px solid var(--line); padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside class="panel">
+    <div class="head">
+      <h1>Type<br>Grid</h1>
+      <a href="index.html">← home</a>
+    </div>
+
+    <div class="row">
+      <button id="save" class="primary">Save PNG</button>
+      <button id="random">Random grid</button>
+    </div>
+    <div class="row">
+      <button id="color">Color</button>
+      <button id="gridToggle" aria-pressed="true">Grid</button>
+      <button id="clear">Clear</button>
+    </div>
+
+    <div class="group">
+      <span class="label">Font</span>
+      <select id="fontSel" aria-label="Font"></select>
+      <div class="row">
+        <button id="fontLocal">My fonts</button>
+        <button id="fontFileBtn">Font file</button>
+      </div>
+      <input type="text" id="fontName" placeholder="Type an installed font name, press Enter" spellcheck="false" hidden>
+      <input type="file" id="fontFile" accept=".ttf,.otf,.woff,.woff2,font/*" hidden>
+    </div>
+
+    <div class="group">
+      <span class="label">Letters</span>
+      <label class="slider"><span>Weight</span><input id="wght" type="range" min="100" max="900" step="1"><output id="wghtVal"></output></label>
+      <label class="slider"><span>Stretch X</span><input id="ox" type="range" min="-10" max="10" step="0.1"><output id="oxVal"></output></label>
+      <label class="slider"><span>Stretch Y</span><input id="oy" type="range" min="-10" max="10" step="0.1"><output id="oyVal"></output></label>
+      <label class="slider"><span>Slant</span><input id="skew" type="range" min="-35" max="35" step="0.1"><output id="skewVal"></output></label>
+    </div>
+
+    <div class="group">
+      <span class="label">Images</span>
+      <div class="row">
+        <button id="cellImg">Image in cells</button>
+        <button id="bgImg">Background</button>
+        <button id="bgClear" hidden style="flex:0 0 auto" title="Remove background" aria-label="Remove background">✕</button>
+      </div>
+      <input type="file" id="cellFile" accept="image/*" hidden>
+      <input type="file" id="bgFile" accept="image/*" hidden>
+    </div>
+
+    <div class="group">
+      <span class="label">Caption</span>
+      <input type="text" id="caption" maxlength="90" spellcheck="false">
+    </div>
+
+    <div class="status" id="status" role="status"></div>
+
+    <ul class="help">
+      <li><b>Click</b> a cell, then type a letter</li>
+      <li><b>Double-click</b> to type several letters in one cell</li>
+      <li><b>Shift-click</b> or drag to span a letter across cells</li>
+      <li><b>Drag grid lines</b> to resize rows and columns</li>
+      <li><b>Arrows</b> move · <b>Backspace</b> deletes</li>
+      <li><b>⌘/Ctrl+Z</b> undo · <b>Shift+⌘/Ctrl+Z</b> redo</li>
+    </ul>
+  </aside>
+
+  <main class="stage">
+    <div class="poster" id="poster">
+      <canvas id="cv" aria-label="Poster canvas"></canvas>
+    </div>
+  </main>
+</div>
+<input id="kb" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-hidden="true" tabindex="-1">
+
+<script>
+(() => {
+  const W = 1000, H = 1429, CAP = 40;
+  const NC = 7, NR = 6, MIN = 0.035;
+  const DEFAULT_FONT = 'Archivo';
+  const cleanName = n => String(n || '').replace(/["\\;]/g, '').trim();
+  const fontStack = () => `"${cleanName(state.font) || DEFAULT_FONT}", "Archivo", "Helvetica Neue", Arial, sans-serif`;
+  const STORE = 'typegrid-v1';
+  const PALETTES = [
+    ['#ffffff', '#0b0b0b'], ['#0b0b0b', '#ffffff'], ['#f4f1ea', '#e63312'], ['#e63312', '#f4f1ea'],
+    ['#ffe600', '#0b0b0b'], ['#1d3bff', '#ffffff'], ['#f7c6d9', '#0e4d3a'], ['#0e4d3a', '#f2e9d0'],
+    ['#ff5b1f', '#1a1466'], ['#d7ff3e', '#1a1a1a'], ['#101a5c', '#ff8fb1'], ['#efe6ff', '#5b21d6'],
+  ];
+
+  const $ = id => document.getElementById(id);
+  const cv = $('cv'), ctx = cv.getContext('2d'), kb = $('kb');
+
+  const B = (c0, r0, c1, r1, text) => ({ c0, r0, c1, r1, text });
+  const defaults = () => ({
+    cols: [0.2, 0.11, 0.09, 0.22, 0.12, 0.15, 0.11],
+    rows: [0.2, 0.06, 0.16, 0.2, 0.19, 0.19],
+    blocks: [
+      B(0,0,0,0,'T'), B(1,0,1,0,'Y'), B(2,0,2,0,'P'), B(3,0,6,0,'E'),
+      B(1,1,1,1,'I'), B(2,1,2,1,'N'), B(4,1,4,1,'A'),
+      B(0,2,1,2,'G'), B(2,2,2,2,'R'), B(3,2,3,2,'I'), B(4,2,6,2,'D'),
+      B(0,3,0,3,'P'), B(1,3,2,3,'O'), B(3,3,3,3,'S'), B(4,3,4,3,'T'), B(5,3,5,3,'E'), B(6,3,6,3,'R'),
+      B(0,4,1,5,'2'), B(2,4,3,5,'0'), B(4,4,4,5,'2'), B(5,4,6,5,'6'),
+    ],
+    font: DEFAULT_FONT, wght: 740, ox: 0, oy: 0, skew: 0,
+    bg: '#ffffff', ink: '#0b0b0b', grid: true, photo: null,
+    caption: 'type grid / archivo / ' + new Date().getFullYear(),
+  });
+
+  let state = defaults();
+  const images = new Map();   // id -> HTMLImageElement (kept out of state so undo stays cheap)
+  let imgSeq = 1;
+  let sel = null, anchor = null, multi = false;
+  const undo = [], redo = [];
+
+  // ---------- persistence ----------
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE) || 'null');
+    if (saved && saved.cols?.length === NC && saved.rows?.length === NR) state = Object.assign(defaults(), saved);
+  } catch (e) {}
+  function persist() {
+    try {
+      const s = JSON.parse(JSON.stringify(state));
+      s.photo = null;
+      s.blocks = s.blocks.map(b => { delete b.img; return b; }).filter(b => b.text);
+      localStorage.setItem(STORE, JSON.stringify(s));
+    } catch (e) {}
+  }
+
+  // ---------- history ----------
+  function pushUndo() {
+    const snap = JSON.stringify(state);
+    if (undo[undo.length - 1] === snap) return;
+    undo.push(snap); if (undo.length > 200) undo.shift();
+    redo.length = 0;
+  }
+  function stepHistory(from, to) {
+    const cur = JSON.stringify(state);
+    let snap = from.pop();
+    while (snap === cur && from.length) snap = from.pop();
+    if (snap === undefined || snap === cur) return;
+    to.push(cur);
+    state = JSON.parse(snap);
+    multi = false;
+    syncUI(); commit();
+  }
+
+  // ---------- geometry ----------
+  const edges = (fr, total) => { const out = [0]; fr.forEach(f => out.push(out[out.length - 1] + f * total)); out[out.length - 1] = total; return out; };
+  const xs = () => edges(state.cols, W), ys = () => edges(state.rows, H);
+  const blockAt = (c, r) => state.blocks.find(b => c >= b.c0 && c <= b.c1 && r >= b.r0 && r <= b.r1);
+  const sameRect = (a, b) => a && b && a.c0 === b.c0 && a.c1 === b.c1 && a.r0 === b.r0 && a.r1 === b.r1;
+  const overlaps = (a, b) => a.c0 <= b.c1 && a.c1 >= b.c0 && a.r0 <= b.r1 && a.r1 >= b.r0;
+  const stretch = v => Math.pow(2, v / 4);
+
+  // ---------- rendering ----------
+  function cover(c, img, x, y, w, h) {
+    const s = Math.max(w / img.naturalWidth, h / img.naturalHeight);
+    const dw = img.naturalWidth * s, dh = img.naturalHeight * s;
+    c.drawImage(img, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh);
+  }
+  function drawText(c, text, x, y, w, h) {
+    c.font = `${state.wght} 200px ${fontStack()}`;
+    c.textAlign = 'left'; c.textBaseline = 'alphabetic';
+    const m = c.measureText(text);
+    const l = m.actualBoundingBoxLeft, r = m.actualBoundingBoxRight;
+    const a = m.actualBoundingBoxAscent, d = m.actualBoundingBoxDescent;
+    const bw = l + r, bh = a + d;
+    if (!(bw > 0) || !(bh > 0)) return;
+    c.translate(x + w / 2, y + h / 2);
+    c.transform(1, 0, -Math.tan(state.skew * Math.PI / 180), 1, 0, 0);
+    c.scale(w / bw * stretch(state.ox), h / bh * stretch(state.oy));
+    c.fillStyle = state.ink;
+    c.fillText(text, (l - r) / 2, (a - d) / 2);
+  }
+  function render(c, scale, ui) {
+    const X = xs(), Y = ys();
+    c.setTransform(scale, 0, 0, scale, 0, 0);
+    c.fillStyle = state.bg; c.fillRect(0, 0, W, H + CAP);
+    const photo = state.photo && images.get(state.photo);
+    if (photo) { c.save(); c.beginPath(); c.rect(0, 0, W, H); c.clip(); cover(c, photo, 0, 0, W, H); c.restore(); }
+
+    if (ui && state.grid) {
+      c.save(); c.globalAlpha = 0.22; c.strokeStyle = state.ink; c.lineWidth = 1; c.beginPath();
+      X.forEach(x => { c.moveTo(x, 0); c.lineTo(x, H); });
+      Y.forEach(y => { c.moveTo(0, y); c.lineTo(W, y); });
+      c.stroke(); c.restore();
+    }
+
+    for (const b of state.blocks) {
+      const x = X[b.c0], y = Y[b.r0], w = X[b.c1 + 1] - x, h = Y[b.r1 + 1] - y;
+      c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip();
+      const img = b.img && images.get(b.img);
+      if (img) cover(c, img, x, y, w, h);
+      if (b.text) drawText(c, b.text, x, y, w, h);
+      c.restore();
+    }
+
+    c.fillStyle = state.ink; c.fillRect(0, H, W, CAP);
+    c.fillStyle = state.bg; c.font = '500 15px ui-monospace, Menlo, Consolas, monospace';
+    c.textAlign = 'left'; c.textBaseline = 'middle';
+    c.fillText(state.caption || '', 16, H + CAP / 2 + 1, W - 32);
+    c.strokeStyle = state.ink; c.lineWidth = 2; c.strokeRect(1, 1, W - 2, H + CAP - 2);
+
+    if (ui && sel) {
+      const x = X[sel.c0], y = Y[sel.r0], w = X[sel.c1 + 1] - x, h = Y[sel.r1 + 1] - y;
+      c.save();
+      c.lineWidth = 6; c.strokeStyle = '#ffffff'; c.strokeRect(x + 1, y + 1, w - 2, h - 2);
+      c.lineWidth = 3; c.strokeStyle = '#2b5cff'; if (multi) c.setLineDash([12, 8]);
+      c.strokeRect(x + 1, y + 1, w - 2, h - 2);
+      c.restore();
+    }
+  }
+  function draw() {
+    const rect = cv.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 3);
+    const pw = Math.max(1, Math.round(rect.width * dpr)), ph = Math.max(1, Math.round(rect.height * dpr));
+    if (cv.width !== pw || cv.height !== ph) { cv.width = pw; cv.height = ph; }
+    render(ctx, cv.width / W, true);
+  }
+  let fontTimer;
+  function commit() {
+    draw(); persist();
+    // Make sure every typed character's font subset is loaded, then repaint.
+    clearTimeout(fontTimer);
+    fontTimer = setTimeout(() => {
+      const text = state.blocks.map(b => b.text).join('') || 'A';
+      document.fonts?.load(`${state.wght} 40px ${fontStack()}`, text).then(draw, () => {});
+    }, 30);
+  }
+  function setStatus() {
+    $('status').textContent = multi ? 'Multi-letter mode — keep typing, Enter to finish' : '';
+  }
+
+  // ---------- editing ----------
+  function selectCell(c, r) {
+    const b = blockAt(c, r);
+    sel = b ? { c0: b.c0, r0: b.r0, c1: b.c1, r1: b.r1 } : { c0: c, r0: r, c1: c, r1: r };
+    anchor = { c, r };
+  }
+  function move(dc, dr) {
+    if (!sel) return selectCell(0, 0);
+    let c = dc > 0 ? sel.c1 + 1 : dc < 0 ? sel.c0 - 1 : sel.c0;
+    let r = dr > 0 ? sel.r1 + 1 : dr < 0 ? sel.r0 - 1 : sel.r0;
+    if (c >= NC) { c = 0; r = Math.min(NR - 1, sel.r0 + 1); if (sel.r0 === NR - 1) c = NC - 1; }
+    if (c < 0) { c = NC - 1; r = sel.r0 - 1; if (r < 0) { r = 0; c = 0; } }
+    r = Math.max(0, Math.min(NR - 1, r));
+    selectCell(c, r);
+  }
+  function replaceSel(make) {
+    const exact = state.blocks.find(b => sameRect(b, sel));
+    state.blocks = state.blocks.filter(b => !overlaps(b, sel));
+    const nb = make(exact);
+    if (nb && (nb.text || nb.img)) state.blocks.push(Object.assign({ c0: sel.c0, r0: sel.r0, c1: sel.c1, r1: sel.r1 }, nb));
+  }
+  function typeChar(ch) {
+    if (!sel) return;
+    pushUndo();
+    if (multi) {
+      replaceSel(ex => ({ text: (ex?.text || '') + ch, img: ex?.img }));
+    } else {
+      const single = sel.c0 === sel.c1 && sel.r0 === sel.r1;
+      replaceSel(ex => ({ text: ch.trim(), img: ex?.img }));
+      if (single) move(1, 0);
+    }
+  }
+  function backspace() {
+    if (!sel) return;
+    pushUndo();
+    if (multi) {
+      replaceSel(ex => ({ text: [...(ex?.text || '')].slice(0, -1).join(''), img: ex?.img }));
+      return;
+    }
+    if (!state.blocks.some(b => overlaps(b, sel))) move(-1, 0);
+    state.blocks = state.blocks.filter(b => !overlaps(b, sel));
+  }
+
+  kb.addEventListener('input', () => {
+    const v = kb.value; kb.value = '';
+    for (const ch of v) typeChar(ch);
+    commit();
+  });
+  kb.addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey) return;
+    const k = e.key;
+    if (k === 'Backspace') backspace();
+    else if (k === 'Delete') { if (sel) { pushUndo(); state.blocks = state.blocks.filter(b => !overlaps(b, sel)); } }
+    else if (k === 'Enter' || k === 'Escape') { if (multi) multi = false; else if (k === 'Escape') sel = null; else move(0, 1); }
+    else if (k === 'ArrowRight') { multi = false; move(1, 0); }
+    else if (k === 'ArrowLeft') { multi = false; move(-1, 0); }
+    else if (k === 'ArrowDown') { multi = false; move(0, 1); }
+    else if (k === 'ArrowUp') { multi = false; move(0, -1); }
+    else return;
+    e.preventDefault(); setStatus(); commit();
+  });
+  document.addEventListener('keydown', e => {
+    if (!(e.metaKey || e.ctrlKey) || e.key.toLowerCase() !== 'z') return;
+    if (e.target.id === 'caption') return;
+    e.preventDefault();
+    e.shiftKey ? stepHistory(redo, undo) : stepHistory(undo, redo);
+    setStatus();
+  });
+
+  // ---------- pointer: select cells, drag grid lines ----------
+  function toPoster(e) {
+    const r = cv.getBoundingClientRect();
+    return { x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * W / r.width, tol: 7 * W / r.width };
+  }
+  function lineAt(p) {
+    if (p.y > H) return null;
+    const X = xs(), Y = ys(); let best = null;
+    for (let i = 1; i < NC; i++) { const d = Math.abs(X[i] - p.x); if (d < p.tol && (!best || d < best.d)) best = { axis: 'x', i, d }; }
+    for (let i = 1; i < NR; i++) { const d = Math.abs(Y[i] - p.y); if (d < p.tol && (!best || d < best.d)) best = { axis: 'y', i, d }; }
+    return best;
+  }
+  function cellAt(p) {
+    const X = xs(), Y = ys();
+    let c = X.findIndex((x, i) => i < NC && p.x >= x && p.x < X[i + 1]);
+    let r = Y.findIndex((y, i) => i < NR && p.y >= y && p.y < Y[i + 1]);
+    if (c < 0) c = p.x < 0 ? 0 : NC - 1;
+    if (r < 0) r = p.y < 0 ? 0 : NR - 1;
+    return { c, r };
+  }
+  const rectOf = (a, b) => ({ c0: Math.min(a.c, b.c), c1: Math.max(a.c, b.c), r0: Math.min(a.r, b.r), r1: Math.max(a.r, b.r) });
+  let drag = null;
+
+  cv.addEventListener('pointerdown', e => {
+    if (e.button) return;
+    e.preventDefault();
+    kb.focus({ preventScroll: true });
+    cv.setPointerCapture(e.pointerId);
+    const p = toPoster(e), line = lineAt(p);
+    if (line) { pushUndo(); drag = { type: 'line', line }; return; }
+    if (p.y > H) return;
+    const cell = cellAt(p);
+    multi = false;
+    if (e.shiftKey && anchor) sel = rectOf(anchor, cell);
+    else selectCell(cell.c, cell.r);
+    drag = { type: 'sel', last: cell };
+    setStatus(); draw();
+  });
+  cv.addEventListener('pointermove', e => {
+    const p = toPoster(e);
+    if (!drag) {
+      const l = lineAt(p);
+      cv.style.cursor = l ? (l.axis === 'x' ? 'col-resize' : 'row-resize') : p.y > H ? 'default' : 'text';
+      return;
+    }
+    if (drag.type === 'line') {
+      const { axis, i } = drag.line;
+      const fr = axis === 'x' ? state.cols : state.rows, total = axis === 'x' ? W : H;
+      const E = axis === 'x' ? xs() : ys();
+      const pos = Math.max(E[i - 1] + MIN * total, Math.min(E[i + 1] - MIN * total, axis === 'x' ? p.x : p.y));
+      fr[i - 1] = (pos - E[i - 1]) / total; fr[i] = (E[i + 1] - pos) / total;
+      draw();
+    } else {
+      const cell = cellAt(p);
+      if (cell.c !== drag.last.c || cell.r !== drag.last.r) { drag.last = cell; sel = rectOf(anchor, cell); draw(); }
+    }
+  });
+  const endDrag = () => { if (drag?.type === 'line') persist(); drag = null; };
+  cv.addEventListener('pointerup', endDrag);
+  cv.addEventListener('pointercancel', endDrag);
+  cv.addEventListener('dblclick', e => {
+    const p = toPoster(e);
+    if (lineAt(p) || p.y > H) return;
+    const cell = cellAt(p); selectCell(cell.c, cell.r);
+    multi = true; kb.focus({ preventScroll: true }); setStatus(); draw();
+  });
+
+  // ---------- controls ----------
+  const sliders = [['wght', v => Math.round(v)], ['ox', v => (+v).toFixed(1)], ['oy', v => (+v).toFixed(1)], ['skew', v => Math.round(v) + '°']];
+  function syncUI() {
+    sliders.forEach(([id, fmt]) => { $(id).value = state[id]; $(id + 'Val').textContent = fmt(state[id]); });
+    addFontOption(state.font); $('fontSel').value = state.font;
+    $('gridToggle').setAttribute('aria-pressed', state.grid);
+    $('bgClear').hidden = !(state.photo && images.get(state.photo));
+    $('caption').value = state.caption;
+  }
+  sliders.forEach(([id, fmt]) => {
+    const el = $(id);
+    el.addEventListener('pointerdown', pushUndo);
+    el.addEventListener('keydown', pushUndo);
+    el.addEventListener('input', () => { state[id] = +el.value; $(id + 'Val').textContent = fmt(state[id]); commit(); });
+  });
+  $('caption').addEventListener('focus', pushUndo);
+  $('caption').addEventListener('input', e => { state.caption = e.target.value; commit(); });
+
+  $('random').onclick = () => {
+    pushUndo();
+    const rnd = n => { const a = Array.from({ length: n }, () => 0.35 + Math.pow(Math.random(), 1.6) * 2.4); const s = a.reduce((x, y) => x + y); return a.map(v => v / s); };
+    state.cols = rnd(NC); state.rows = rnd(NR); commit();
+  };
+  $('color').onclick = () => {
+    pushUndo();
+    let p; do { p = PALETTES[Math.floor(Math.random() * PALETTES.length)]; } while (p[0] === state.bg && p[1] === state.ink);
+    [state.bg, state.ink] = p; commit();
+  };
+  $('gridToggle').onclick = () => { state.grid = !state.grid; syncUI(); commit(); };
+  $('clear').onclick = () => { pushUndo(); state.blocks = []; multi = false; setStatus(); commit(); };
+
+  // ---------- fonts: installed on this computer, or loaded from a file ----------
+  const fontSel = $('fontSel');
+  function addFontOption(name, group) {
+    name = cleanName(name);
+    if (!name || [...fontSel.options].some(o => o.value === name)) return;
+    const o = new Option(name, name);
+    const parent = group ? (fontSel.querySelector(`optgroup[label="${group}"]`) || fontSel.appendChild(Object.assign(document.createElement('optgroup'), { label: group }))) : fontSel;
+    parent.appendChild(o);
+  }
+  function setFont(name) {
+    name = cleanName(name); if (!name) return;
+    pushUndo(); state.font = name; syncUI(); commit();
+  }
+  addFontOption(DEFAULT_FONT);
+  fontSel.onchange = () => setFont(fontSel.value);
+
+  $('fontLocal').onclick = async () => {
+    if (!window.queryLocalFonts) {   // Safari / Firefox: no font list, but any installed font works by name
+      $('fontName').hidden = false; $('fontName').focus();
+      $('status').textContent = 'This browser can\'t list fonts — type the font\'s name instead';
+      return;
+    }
+    try {
+      const fonts = await window.queryLocalFonts();
+      const families = [...new Set(fonts.map(f => f.family))].sort((a, b) => a.localeCompare(b));
+      if (!families.length) { $('status').textContent = 'No fonts returned — allow font access for this page'; return; }
+      families.forEach(f => addFontOption(f, 'On this computer'));
+      $('status').textContent = families.length + ' fonts added to the list';
+      fontSel.focus(); fontSel.showPicker?.();
+    } catch (e) {
+      $('fontName').hidden = false;
+      $('status').textContent = 'Font access was blocked — type the font\'s name instead';
+    }
+  };
+  $('fontName').addEventListener('keydown', e => {
+    if (e.key !== 'Enter') return;
+    const name = cleanName(e.target.value); if (!name) return;
+    addFontOption(name, 'On this computer'); setFont(name); e.target.value = '';
+    $('status').textContent = document.fonts.check(`40px "${name}"`) ? '' : 'Font not found — check the exact name';
+  });
+  $('fontFileBtn').onclick = () => $('fontFile').click();
+  $('fontFile').onchange = async e => {
+    const file = e.target.files[0]; e.target.value = '';
+    if (!file) return;
+    const name = cleanName(file.name.replace(/\.[^.]+$/, '')) || 'Custom font';
+    try {
+      // Full weight range: variable fonts respond to the Weight slider, static ones are never faux-bolded.
+      const face = new FontFace(name, await file.arrayBuffer(), { weight: '1 1000' });
+      await face.load(); document.fonts.add(face);
+      addFontOption(name, 'From files'); setFont(name);
+      $('status').textContent = '';
+    } catch (err) {
+      $('status').textContent = 'Could not read that font file';
+    }
+  };
+
+  function loadImage(file, done) {
+    if (!file) return;
+    const fr = new FileReader();
+    fr.onload = () => { const img = new Image(); img.onload = () => { const id = 'i' + imgSeq++; images.set(id, img); done(id); }; img.src = fr.result; };
+    fr.readAsDataURL(file);
+  }
+  $('cellImg').onclick = () => {
+    if (!sel) { $('status').textContent = 'Select one or more cells first'; return; }
+    $('cellFile').click();
+  };
+  $('cellFile').onchange = e => {
+    loadImage(e.target.files[0], id => { pushUndo(); replaceSel(ex => ({ text: ex?.text || '', img: id })); commit(); });
+    e.target.value = '';
+  };
+  $('bgImg').onclick = () => $('bgFile').click();
+  $('bgFile').onchange = e => {
+    loadImage(e.target.files[0], id => { pushUndo(); state.photo = id; syncUI(); commit(); });
+    e.target.value = '';
+  };
+  $('bgClear').onclick = () => { pushUndo(); state.photo = null; syncUI(); commit(); };
+
+  $('save').onclick = () => {
+    const out = document.createElement('canvas'), k = 3;
+    out.width = W * k; out.height = (H + CAP) * k;
+    render(out.getContext('2d'), k, false);
+    out.toBlob(blob => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob); a.download = 'type-grid-poster.png';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    }, 'image/png');
+  };
+
+  new ResizeObserver(draw).observe($('poster'));
+  syncUI(); commit();
+  document.fonts?.ready.then(draw);
+})();
+</script>
+</body>
+</html>
