@@ -12,10 +12,19 @@
         "thoughts": null
     },
     {
+        "thing":"Familia / Familia de dinosaurios series (circa 1990–1995)",
+        "from":"Feliciano Centurión",
+        "image":"images/collected/godzilla-feliciano-centurion.png",
+        "consumed":"2026-12-14",
+        "type":"art",
+        "tags":["queerness", "art"]
+    },
+    {
         "thing":"Bellicorum instrumentorum liber. Un autómata del SXV",
         "from":"Giovanni Fontana",
         "year":"1500",
         "consumed":"2026-12-15",
+        "image":"images/collected/demoniamecanicagiovannifontana.jpg",
         "type":"art",
         "tags":["art"],
         "thoughts":"Demonia mecánica, escuchado en Las hijas de Felipe. Interesante pa ver los autómatas de la época."
