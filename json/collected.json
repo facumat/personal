@@ -12,7 +12,17 @@
         "thoughts": null
     },
     {
+        "thing":"Bellicorum instrumentorum liber. Un autómata del SXV",
+        "from":"Giovanni Fontana",
+        "year":"1500",
+        "consumed":"2026-12-15",
+        "type":"art",
+        "tags":["art"],
+        "thoughts":"Demonia mecánica, escuchado en Las hijas de Felipe. Interesante pa ver los autómatas de la época."
+    },
+    {
         "thing":"The bath, 1951",
+        "year":"1951",
         "from":"Paul Cadmus",
         "image":"images/collected/cadmusbath1950.jpg",
         "consumed":"2026-12-14",
@@ -22,6 +32,7 @@
     {
         "thing":"El bosque sagrado",
         "from":"Manuel Garrido Palacios",
+        "year":"1987",
         "url":"https://www.rtve.es/play/videos/el-bosque-sagrado/",
         "consumed":"2026-12-11",
         "type":"series",
