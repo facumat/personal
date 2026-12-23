@@ -516,6 +516,11 @@ td {
     display: none;
 }
 
+/* once the original is in, a second click opens it on its own */
+a.dither.full {
+    cursor: zoom-in;
+}
+
 .dither.loading {
     cursor: progress;
 }
